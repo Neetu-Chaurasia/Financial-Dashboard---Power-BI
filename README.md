@@ -44,5 +44,3 @@ The dataset used in this project is the **Financials sample dataset** provided b
 
 This project was created to strengthen skills in data visualization, financial analysis, and dashboard development using Power BI.
 
-* A **Screenshots** section
-* A **Skills demonstrated** section for recruiters
