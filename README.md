@@ -43,4 +43,5 @@ The dataset used in this project is the **Financials sample dataset** provided b
 ## Purpose
 
 This project was created to strengthen skills in data visualization, financial analysis, and dashboard development using Power BI.
+<img width="701" height="396" alt="image" src="https://github.com/user-attachments/assets/b2c33df9-5a75-43ff-b55b-f5e5ddfc2ab3" />
 
